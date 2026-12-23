@@ -1,3 +1,4 @@
+' Gambas Playground - most examples by Charlie Ogier
 Public Sub Main()
 Dim sString As String = "The\t \equick\n \fbrownfox \vcost £125.00 or €145.00 or $160.00 \bto \ncapture ©®" 
 Dim sStd, sExtend As String

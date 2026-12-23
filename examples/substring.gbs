@@ -1,3 +1,4 @@
+' Gambas Playground - most examples by Charlie Ogier
 Public Sub Main()
 Dim sString As String = "THE QUICK BROWN FOX JUMPS OVER THE LAZY DOG"
  

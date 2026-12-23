@@ -1,3 +1,4 @@
+' Gambas Playground - most examples by Charlie Ogier
 Public Sub Main()
 Dim sHaystack As String[] = ["Zig", "Zag", "Wally", "Ronald", "Bush", "Krusty", "Charlie", "Bush", "Boz", "Zag"]
 Dim sNeedle As String = "Charlie"

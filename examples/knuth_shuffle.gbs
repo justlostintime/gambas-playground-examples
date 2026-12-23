@@ -1,3 +1,4 @@
+' Gambas Playground - most examples by Charlie Ogier
 Public Sub Main()
 Dim iTotal As Integer = 40
 Dim iCount, iRand1, iRand2 As Integer
@@ -9,7 +10,11 @@ Next
  
 Print "Original = ";
 For iCount = 0 To iArray.Max
-  If iCount = iArray.max Then Print iArray[iCount]; Else Print iArray[iCount] & ",";
+  If iCount = iArray.max Then
+    Print iArray[iCount];
+  Else
+    Print iArray[iCount] & ",";
+  Endif
 Next
  
 For iCount = iTotal DownTo 0
@@ -20,7 +25,11 @@ Next
  
 Print gb.NewLine & "Shuffled = ";
 For iCount = 0 To iArray.Max
-  If iCount = iArray.max Then Print iArray[iCount]; Else Print iArray[iCount] & ",";
+  If iCount = iArray.max Then
+    Print iArray[iCount];
+  Else
+    Print iArray[iCount] & ",";
+  Endif
 Next
  
 End

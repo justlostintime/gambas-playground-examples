@@ -1,3 +1,4 @@
+' Gambas Playground - most examples by Charlie Ogier
 Public Sub Main()
  
 Print StripChars("She was a soul stripper. She took my heart!", "aei")

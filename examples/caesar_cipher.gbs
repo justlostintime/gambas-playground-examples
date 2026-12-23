@@ -1,3 +1,4 @@
+' Gambas Playground - most examples by Charlie Ogier
 Public Sub Main()
 Dim byKey As Byte = 3                                                                 'The key (Enter 26 to get the same output as input)
 Dim byCount As Byte                                                                   'Counter

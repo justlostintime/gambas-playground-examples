@@ -1,3 +1,4 @@
+' Gambas Playground - most examples by Charlie Ogier
 Public Sub Main()
  
 Print "Boolean =\t " & SizeOf(gb.Boolean)

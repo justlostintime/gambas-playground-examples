@@ -1,3 +1,4 @@
+' Gambas Playground - most examples by Charlie Ogier
 Public Sub Main()
 Dim sInput As String[] = ["", "ABC", "ABC DEF", "ABC DEF G H"]
 Dim sTemp As String

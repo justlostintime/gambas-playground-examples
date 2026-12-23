@@ -1,3 +1,4 @@
+' Gambas Playground - most examples by Charlie Ogier
 'Code 'stolen' from Free Basic and altered to work in Gambas
  
 Public Sub Main()

@@ -1,3 +1,4 @@
+' Gambas Playground - most examples by Charlie Ogier
 Public Sub Main()
 Dim sToCode As String[] = ["broood", "bananaaa", "hiphophiphop"]  'Samples to process
 Dim sHold As New String[]                                         'To store results

@@ -1,3 +1,4 @@
+' Gambas Playground - most examples by Charlie Ogier
 'How many times do you need to loop through randomly generated numbers before you randomly get '123456789'?
 
 Public Sub Main()

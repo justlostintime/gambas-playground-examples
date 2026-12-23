@@ -1,3 +1,4 @@
+' Gambas Playground - most examples by Charlie Ogier
 Public Sub main()
 Dim src As String
 Dim dst As String

@@ -1,3 +1,4 @@
+' Gambas Playground - most examples by Charlie Ogier
 Public Sub Main()
  
 Print Subst("Mary had a &1 lamb", "little")

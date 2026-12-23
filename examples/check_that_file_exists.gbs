@@ -1,3 +1,4 @@
+' Gambas Playground - most examples by Charlie Ogier
 Public Sub Main()
  
 If Exist(User.Home &/ "input.txt") Then Print "'input.txt' does exist in the Home folder"

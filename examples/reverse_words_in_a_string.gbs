@@ -1,3 +1,4 @@
+' Gambas Playground - most examples by Charlie Ogier
 Public Sub Main()
 Dim sString As New String[10]                                     'Array for the input text
 Dim sLine As New String[]                                         'Array of each word in a line

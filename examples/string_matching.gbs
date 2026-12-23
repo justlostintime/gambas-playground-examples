@@ -1,3 +1,4 @@
+' Gambas Playground - most examples by Charlie Ogier
 Public Sub Main()
 Dim sString1 As String = "Hello world"
 Dim sString2 As String = "Hello"

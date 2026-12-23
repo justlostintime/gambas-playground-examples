@@ -1,3 +1,4 @@
+' Gambas Playground - most examples by Charlie Ogier
 Public Sub Main()
 Dim sEvil, sOdious As String                         'To store the output for printing Evil and Odious 
 Dim iCount, iEvil, iOdious As Integer                'Counters

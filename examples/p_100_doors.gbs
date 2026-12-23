@@ -1,3 +1,4 @@
+' Gambas Playground - most examples by Charlie Ogier
 Public Sub Main()
 Dim bDoor As New Boolean[101]
 Dim siCount1, siCount2, siStart As Short

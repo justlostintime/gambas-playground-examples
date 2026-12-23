@@ -1,3 +1,4 @@
+' Gambas Playground - most examples by Charlie Ogier
 Public Sub Main()
 Dim sString As String = "rosetta code phrase reversal"  'The string
 Dim sNewString, sTemp As String                         'String variables

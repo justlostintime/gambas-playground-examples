@@ -1,3 +1,4 @@
+' Gambas Playground - most examples by Charlie Ogier
 'Altered to prevent lines starting with ']' or ending with '[' being generated as they can't work
  
 siNumberOfBrackets As Short = 20              'Maximum amount of brackets in a line

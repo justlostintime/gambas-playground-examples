@@ -8,8 +8,15 @@ so here is a copy of each one: 108 small Gambas programs.
 - `index.tsv` - one line per example: its name, its file in `examples/`, the number of the gist it was copied from
   (`https://gist.github.com/<number>`), with a tab between them
 
-The programs are exact copies of the gists, except *Count to ten* and *Empty XML document*, which came from the
-playground's old help page as bare lines: they were put inside a `Main()`.
+The programs are copies of the gists, with these changes:
+
+- each one starts with a line that names Charlie Ogier, the author of most of them (the gists do not say which few are
+  by others)
+- *Count to ten* and *Empty XML document* came from the playground's old help page as bare lines: they were put inside
+  a `Main()`
+- *Sorting algorithms/Bubble sort* and *Sorting algorithms/Cocktail sort* have the number 448 in their list, too big for
+  a `Byte`: the list is a `Short[]` now
+- *Knuth shuffle* had `Print ...; Else` on one line, which the compiler refuses: the `If` is on lines of its own now
 
 [gsh](https://github.com/justlostintime/gsh), the Gambas shell, uses these files in its `playground` command.
 
