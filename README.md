@@ -18,9 +18,19 @@ The programs are copies of the gists, with these changes:
   a `Byte`: the list is a `Short[]` now
 - *Knuth shuffle* had `Print ...; Else` on one line, which the compiler refuses: the `If` is on lines of its own now
 
+## The program: gsh_playground
+
+`app/` has a desktop program to browse, change and run the examples, the code beside its result: from A to Z or in a
+suggested learning order, with **Run**, **Stop** (a run ends after 2 minutes in any case), **Reset** and **Help**. Your
+copies are in `~/.gsh_desktop_playground`. The code runs as you and can do all that you can do. It is a script for gsh,
+works on any X11 desktop, and `app/build-deb.sh` makes its package, `gsh-app-playground`.
+
 [gsh](https://github.com/justlostintime/gsh), the Gambas shell, uses these files in its `playground` command.
 
 ## Credits and licence
+
+The program in `app/` is free software, GPL version 2 or later (`app/LICENSE`). The rest of this part is about the
+examples.
 
 The playground was made by Adrien Prokopowicz, Matthew Collins and Charlie Ogier:
 [Matthew-Collins/gambas-playground](https://github.com/Matthew-Collins/gambas-playground), MIT licence, see `LICENSE`.

@@ -1,0 +1,19 @@
+# What gsh_playground needs, one package a line, with its lowest version in brackets: build-deb.sh makes the package's
+# Depends from it.
+gsh (>= 1.8.5)
+gambas3-runtime (>= 3.22)
+gambas3-gb-gtk3 (>= 3.22)
+gambas3-gb-form (>= 3.22)
+gambas3-gb-form-editor (>= 3.22)
+gambas3-gb-form-terminal (>= 3.22)
+gambas3-gb-settings (>= 3.22)
+gambas3-gb-signal (>= 3.22)
+gambas3-gb-image (>= 3.22)
+gambas3-gb-highlight (>= 3.22)
+gambas3-gb-pcre (>= 3.22)
+gambas3-gb-xml (>= 3.22)
+curl
+coreutils
+util-linux
+procps
+libx11-6
