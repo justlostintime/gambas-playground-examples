@@ -1,0 +1,9 @@
+Public Sub Main()
+
+  Dim i As Integer
+
+  For i = 1 To 10
+      Print "Count to "; i
+  Next
+
+End

@@ -1,0 +1,47 @@
+Public Sub Main()
+Dim nums As New Integer[10]
+Dim L0, L1, n As Integer
+ 
+'initial values
+For L0 = 0 To 9
+    nums[L0] = L0
+Next
+'scramble
+For L0 = 9 To 1 Step -1
+    n = Int(Rnd * (L0)) + 1
+    If n <> L0 Then Swap nums[n], nums[L0]
+Next
+'display initial condition
+For L0 = 0 To 9
+    Print nums[L0];
+Next
+Print
+ 
+For L1 = 9 To 1 Step -1
+  n = 0
+  For L0 = 1 To L1
+    If nums[n] < nums[L0] Then n = L0
+  Next
+ 
+  If (n < L1) Then
+    If (n > 0) Then
+      For L0 = 0 To (n \ 2)
+        Swap nums[L0], nums[n - L0]
+      Next
+      For L0 = 0 To 9
+        Print nums[L0];
+      Next
+      Print
+    End If
+      For L0 = 0 To (L1 \ 2)
+        Swap nums[L0], nums[L1 - L0]
+      Next
+ 
+      For L0 = 0 To 9
+        Print nums[L0];
+      Next
+      Print
+  End If
+Next
+
+End

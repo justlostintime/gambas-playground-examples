@@ -1,0 +1,8 @@
+Use "gb.xml"
+
+Public Sub Main()
+
+  Dim doc As New XmlDocument
+  Print doc.ToString(True)
+
+End
