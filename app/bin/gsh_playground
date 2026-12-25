@@ -824,9 +824,17 @@ Private Sub ResetIt()
 
 End
 
+'' The command that gets a file of the repository. GitHub now and then answers 503 (its cache servers are busy) and is
+'' fine a moment later: curl asks again by itself, after 1, 2, 4 and 8 seconds, also when it took too long
+Private Sub Fetch(sFile As String, sTo As String) As String[]
+
+  Return ["curl", "-fsSL", "--connect-timeout", "5", "--max-time", "20", "--retry", "4", "--retry-max-time", "40", "-o", sTo, Source &/ sFile]
+
+End
+
 Private Sub FetchIndex()
 
-  Exec ["curl", "-fsSL", "--max-time", "20", "-o", CacheDir() &/ "index.new", Source &/ "index.tsv"] As "Index"
+  Exec Fetch("index.tsv", CacheDir() &/ "index.new") As "Index"
 
 End
 
@@ -840,7 +848,7 @@ Public Sub Index_Kill()
   Try Kill CacheDir() &/ "index.new"
   If InStr(sNew, ".gbs\t") = 0 Then                     ' no connection, or not the index
     If $aNames.Count = 0 Then
-      Say("No connection: the list of the examples could not be fetched. Trying again…")
+      Say("The list of the examples could not be fetched (no connection, or GitHub is busy). Trying again…")
       $hRetry.Start()
     Endif
     Return
@@ -859,7 +867,7 @@ Private Sub FetchOriginal(sName As String)
 
   If $cFetched.Exist(sName) Then Return
   $cFetched[sName] = True
-  hFetch = Exec ["curl", "-fsSL", "--max-time", "20", "-o", OriginalPath(sName) & ".new", Source &/ "examples" &/ sName & ".gbs"] As "Original"
+  hFetch = Exec Fetch("examples" &/ sName & ".gbs", OriginalPath(sName) & ".new") As "Original"
   hFetch.Tag = sName
 
 End
@@ -875,7 +883,7 @@ Public Sub Original_Kill()
   If Not sNew Then
     $cFetched.Remove(sName)
     If sName = $sName And If Not $bShown Then
-      Say("No connection: this example is not here yet. Trying again…")
+      Say("This example could not be fetched (no connection, or GitHub is busy). Trying again…")
       $hRetry.Start()
     Endif
     Return
