@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gambas Playground examples</title>
+<!-- The list is read from index.tsv when the page opens: a new example needs no change here -->
+<style>
+:root { color-scheme: light dark; --back: #f7f7f5; --panel: #fff; --text: #202020; --dim: #5c5c5c; --line: #d6d6d2; --link: #1a5fa8; --mark: #e3edf8; }
+@media (prefers-color-scheme: dark) {
+  :root { --back: #1f2023; --panel: #2b2b2b; --text: #eee; --dim: #aaa; --line: #444; --link: #7ab8f5; --mark: #2c3e50; }
+}
+* { box-sizing: border-box; }
+body { margin: 0 auto; padding: 1.5rem 1rem; max-width: 75rem; background: var(--back); color: var(--text); font: 16px/1.5 system-ui, sans-serif; }
+h1 { margin: 0; font-size: 1.6rem; }
+h2 { margin: 0; font-size: 1.1rem; }
+p { margin: .5rem 0 1rem; max-width: 45rem; color: var(--dim); }
+a { color: var(--link); }
+main { display: grid; grid-template-columns: 20rem minmax(0, 1fr); gap: 1.25rem; align-items: start; }
+input { width: 100%; padding: .5rem .7rem; font: inherit; color: inherit; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; }
+#count { margin: .4rem 0; font-size: .875rem; }
+ul { list-style: none; margin: 0; padding: 0; max-height: 70vh; overflow-y: auto; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; }
+li a { display: block; padding: .3rem .7rem; text-decoration: none; }
+li a:hover { text-decoration: underline; }
+li a[aria-current] { background: var(--mark); font-weight: 600; }
+#show { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; min-width: 0; }
+#head { display: flex; flex-wrap: wrap; gap: .25rem 1rem; justify-content: space-between; padding: .6rem 1rem; border-bottom: 1px solid var(--line); }
+pre { margin: 0; padding: 1rem; overflow-x: auto; font: 14px/1.5 ui-monospace, monospace; tab-size: 2; }
+@media (max-width: 45rem) { main { grid-template-columns: minmax(0, 1fr); } ul { max-height: 40vh; } }
+</style>
+</head>
+<body>
+<h1>Gambas Playground examples</h1>
+<p>Small Gambas programs from the Gambas Playground, a website that is gone. Most are by Charlie Ogier.
+<a href="https://github.com/justlostintime/gambas-playground-examples">About them, the credits, and a program to run them</a></p>
+<noscript><p>This page needs JavaScript. The list is also in <a href="index.tsv">index.tsv</a>.</p></noscript>
+<main>
+  <nav aria-label="Examples">
+    <input id="find" type="search" placeholder="Search" aria-label="Search the examples">
+    <p id="count" role="status">Getting the list…</p>
+    <ul id="list"></ul>
+  </nav>
+  <section id="show" hidden>
+    <div id="head"><h2 id="title"></h2><a id="file" download>Download</a></div>
+    <pre id="code" tabindex="0"></pre>
+  </section>
+</main>
+<script>
+const at = id => document.getElementById(id);
+let examples = [];
+
+async function get(path) {
+  const answer = await fetch(path);
+  if (!answer.ok) throw new Error(answer.status);
+  return answer.text();
+}
+
+function fill() {
+  const find = at("find").value.trim().toLowerCase();
+  const found = examples.filter(e => e.title.toLowerCase().includes(find));
+  at("list").replaceChildren(...found.map(e => {
+    const row = document.createElement("li"), link = document.createElement("a");
+    link.href = "#" + e.name;
+    link.textContent = e.title;
+    if (link.hash === location.hash) link.setAttribute("aria-current", "true");
+    row.append(link);
+    return row;
+  }));
+  at("list").hidden = !found.length;
+  at("count").textContent = find ? found.length + " of " + examples.length + " examples" : examples.length + " examples";
+}
+
+function mark() {
+  for (const link of at("list").querySelectorAll("a"))
+    link.hash === location.hash ? link.setAttribute("aria-current", "true") : link.removeAttribute("aria-current");
+}
+
+async function show() {
+  mark();
+  const e = examples.find(e => "#" + e.name === location.hash);
+  at("show").hidden = !e;
+  if (!e) return;
+  const path = "examples/" + e.name + ".gbs";
+  at("title").textContent = e.title;
+  at("file").href = path;
+  at("code").textContent = "Getting the example…";
+  let text;
+  try { text = await get(path); } catch { text = "This example could not be fetched. Reload the page to try again."; }
+  if (location.hash === "#" + e.name) at("code").textContent = text;   // not when another was chosen meanwhile
+}
+
+at("find").addEventListener("input", fill);
+addEventListener("hashchange", show);
+get("index.tsv").then(text => {
+  examples = text.split("\n").map(line => line.split("\t"))
+    .filter(f => f.length > 1 && /^[\w-]+\.gbs$/.test(f[1]))
+    .map(f => ({ title: f[0], name: f[1].slice(0, -4) }));
+  fill();
+  show();
+}).catch(() => at("count").textContent = "The list could not be fetched. Reload the page to try again.");
+</script>
+</body>
+</html>
