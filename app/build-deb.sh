@@ -25,7 +25,8 @@ umask 022
 
 install -d "$ROOT/DEBIAN" "$ROOT/usr/bin" "$ROOT/usr/share/applications" "$ROOT/usr/share/icons/hicolor/scalable/apps" \
     "$ROOT/usr/share/doc/$NAME"
-install -m 755 bin/gsh_playground "$ROOT/usr/bin/"
+sed "s#@VERSION@#$VERSION#" bin/gsh_playground > "$ROOT/usr/bin/gsh_playground"
+chmod 755 "$ROOT/usr/bin/gsh_playground"
 sed "s#@BINDIR@#/usr/bin#g" share/gsh-playground.desktop > "$ROOT/usr/share/applications/gsh-playground.desktop"
 install -m 644 share/gsh-playground.svg "$ROOT/usr/share/icons/hicolor/scalable/apps/"
 cat > "$ROOT/usr/share/doc/$NAME/copyright" <<EOF

@@ -3,6 +3,7 @@
 '''
 ''' Usage:  gsh_playground        open the window (or bring the open one to the front)
 '''         gsh_playground -q     close it
+'''         gsh_playground -v     print the version (the window's title has it too)
 '''
 ''' The list at the left has the examples, from A to Z or in a suggested learning order (the tick box above it), with a
 ''' search box. A click opens one: its code is in the middle, what it prints at the right.
@@ -15,8 +16,8 @@
 ''' order has how many of each topic you ran, the line under the list how many of all. Reset does not change it.
 '''
 ''' Your copy of each example you open is a file in ~/.gsh_desktop_playground; a dot in the list marks those you
-''' changed. The examples come from github.com/justlostintime/gambas-playground-examples; those seen once are kept in
-''' ~/.cache/gsh-desktop/playground and work without a connection.
+''' changed. The examples come from github.com/justlostintime/gambas-playground-examples (its GitHub Pages), a new one there is
+''' in the list at the next start; those seen once are kept in ~/.cache/gsh-desktop/playground and work without a connection.
 '''
 ''' The code runs as a gsh script (gsh -S -c, so gsh's own shared variables are not changed), in the folder of your
 ''' copies, in a terminal: when it asks for something, click there and type. It runs as you and can do all that you can.
@@ -35,7 +36,9 @@ Extern dlsym(hLib As Pointer, sName As String) As Pointer In "libc:6"
 Extern XSetErrorHandler(pHandler As Pointer) As Pointer In "libX11:6"
 Extern execv(sPath As String, pArgv As Pointer) As Integer In "libc:6"
 
-Private Const Source As String = "https://raw.githubusercontent.com/justlostintime/gambas-playground-examples/master"
+' GitHub Pages: raw.githubusercontent.com refuses (503) about 1 in 10 of the files it has not in its cache
+Private Const Source As String = "https://justlostintime.github.io/gambas-playground-examples"
+Private Const Version As String = "@VERSION@"           ' build-deb.sh writes the version here
 Private Const MaxSeconds As Integer = 120               ' a run is stopped then
 Private Const MaxLines As Integer = 5000                ' only the last lines of a longer result are kept
 Private Const WideResult As Integer = 160              ' letters in a line of the result at least: it scrolls sideways
@@ -115,9 +118,13 @@ Public Sub Main()
           Exec ["kill", "-TERM", Trim(File.Load($sPidFile))] Wait
         Endif
         Quit 0
+      Case "-v", "--version"
+        Print "gsh_playground "; ShownVersion()
+        Quit 0
       Case "-h", "--help"
         Print "gsh_playground        browse, change and run the Gambas Playground's examples"
         Print "gsh_playground -q     close it"
+        Print "gsh_playground -v     print the version"
         Quit 0
       Default
         Error "gsh_playground: unknown option "; Args[i]
@@ -192,6 +199,13 @@ Private Sub CacheDir() As String
 
 End
 
+Private Sub ShownVersion() As String
+
+  If Version Begins "@" Then Return "(from the sources)"
+  Return Version
+
+End
+
 Private Sub OriginalPath(sName As String) As String
 
   Return CacheDir() &/ "examples" &/ sName & ".gbs"
@@ -206,7 +220,7 @@ Private Sub MakeWindow()
   Dim aLayout As Integer[]
 
   $hWin = New Window As "Win"
-  $hWin.Title = "Gambas Playground"
+  $hWin.Title = "Gambas Playground " & ShownVersion()
   $hWin.Arrangement = Arrange.Fill
   $hWin.Margin = True
   $hWin.Background = $iBack
@@ -824,7 +838,7 @@ Private Sub ResetIt()
 
 End
 
-'' The command that gets a file of the repository. GitHub now and then answers 503 (its cache servers are busy) and is
+'' The command that gets a file of the repository. A server that is busy (503) is
 '' fine a moment later: curl asks again by itself, after 1, 2, 4 and 8 seconds, also when it took too long
 Private Sub Fetch(sFile As String, sTo As String) As String[]
 
