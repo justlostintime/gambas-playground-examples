@@ -4,6 +4,8 @@ The examples of the Gambas Playground, a website where Gambas code could be writ
 The site is shut down. Its examples were kept as anonymous GitHub gists, which nobody can look after any more,
 so here is a copy of each one: 108 small Gambas programs.
 
+**[Browse the examples](https://justlostintime.github.io/gambas-playground-examples/)** in your web browser.
+
 - `examples/` - one program per file, each with a `Main()`
 - `index.tsv` - one line per example: its name, its file in `examples/`, the number of the gist it was copied from
   (`https://gist.github.com/<number>`), with a tab between them
