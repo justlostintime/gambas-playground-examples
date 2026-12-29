@@ -19,6 +19,8 @@ The programs are copies of the gists, with these changes:
   a `Main()`
 - *Sorting algorithms/Bubble sort* and *Sorting algorithms/Cocktail sort* have the number 448 in their list, too big for
   a `Byte`: the list is a `Short[]` now
+- *Primality by trial division* listed 1 as a prime and left out 2; *Box the compass* called 33.75 degrees North East
+  by East, it is North East by North
 - *Knuth shuffle* had `Print ...; Else` on one line, which the compiler refuses: the `If` is on lines of its own now
 
 ## The program: gsh_playground

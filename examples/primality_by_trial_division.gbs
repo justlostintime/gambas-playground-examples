@@ -1,6 +1,6 @@
 ' Gambas Playground - most examples by Charlie Ogier
 ' Looks for the prime numbers up to 100 by trying to divide each number by all odd numbers
-' up to its square root. (It has a small fault: it lists 1 and leaves out 2.)
+' up to its square root.
 'Reworked from the BBC Basic example
  
 Public Sub Main()
@@ -16,9 +16,9 @@ Public Sub FNisprime(iNum As Integer) As Boolean
 Dim iLoop As Integer
 Dim bReturn As Boolean = True
  
-If iNum <= 1 Then bReturn = False
-If iNum <= 3 Then bReturn = True
-If (iNum And 1) = 0 Then bReturn = False
+If iNum <= 1 Then Return False
+If iNum <= 3 Then Return True
+If (iNum And 1) = 0 Then Return False
  
 For iLoop = 3 To Sqr(iNum) Step 2
   If iNum Mod iLoop = 0 Then bReturn = False
