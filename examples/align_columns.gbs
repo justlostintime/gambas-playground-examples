@@ -1,4 +1,6 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Splits lines of text at each $ sign and prints the words in columns, three times:
+' aligned to the left, to the right and in the centre.
 Public Sub Main()                                                             'Written in Gambas 3.9.2 as a Command line Application - 15/03/2017
 Dim siCount, siCounter, siLength As Short                                     'Counters
 Dim siLongest As Short = -1                                                   'To store the longest 'Word'

@@ -1,4 +1,6 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Makes the next number of the look-and-say sequence by reading the digits aloud: 1211 is
+' one 1, one 2, two 1s, so 111221 follows. Raise i for more steps.
 Public Sub Main()
 Dim i, j, cnt As Integer
 Dim txt$, curr$, result$ As String

@@ -1,4 +1,5 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Repeats a text five times with String$.
 Public Sub Main()
  
 Print String$(5, "ha")

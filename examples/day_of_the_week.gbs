@@ -1,4 +1,5 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Finds the years from 2008 to 2121 in which Christmas Day falls on a Sunday.
 Public Sub Main()
 Dim siCount As Short
  

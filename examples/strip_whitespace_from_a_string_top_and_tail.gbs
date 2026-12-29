@@ -1,4 +1,6 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Removes the spaces at the start of a text, at its end, and at both. The length shows the
+' difference.
 Public Sub Main()
 Dim sString As String = "    Hello world!    "
  

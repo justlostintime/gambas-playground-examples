@@ -1,4 +1,5 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Runs a system command with Shell: ls lists the files in the current folder.
 Public Sub Main()
  
 Shell "ls -aul"

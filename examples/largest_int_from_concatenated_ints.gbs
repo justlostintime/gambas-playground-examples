@@ -1,4 +1,6 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Puts a list of numbers in the order that makes the largest number when they are written
+' one after the other: 9, 98, 76 and so on.
 Public Sub Main()
 Dim iList1 As Integer[] = [1, 34, 3, 98, 9, 76, 45, 4]      'Integer list 1
 Dim iList2 As Integer[] = [54, 546, 548, 60]                'Integer list 2

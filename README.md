@@ -14,6 +14,7 @@ The programs are copies of the gists, with these changes:
 
 - each one starts with a line that names Charlie Ogier, the author of most of them (the gists do not say which few are
   by others)
+- below it, a few comment lines explain what the program does (two programs already did that themselves)
 - *Count to ten* and *Empty XML document* came from the playground's old help page as bare lines: they were put inside
   a `Main()`
 - *Sorting algorithms/Bubble sort* and *Sorting algorithms/Cocktail sort* have the number 448 in their list, too big for

@@ -1,4 +1,5 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Prints a text in capital letters and in small letters.
 Public Sub Main()
 Dim sString As String = "alphaBETA "
  

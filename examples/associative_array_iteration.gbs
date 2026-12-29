@@ -1,4 +1,6 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Goes through a Collection (values with a name, called the key) in two ways: with For
+' Each, which also gives the key, and by asking for each key in turn.
 Public Sub Main()
 Dim cList As Collection = ["2": "quick", "4": "fox", "1": "The", "9": "dog", "7": "the", "5": "jumped", "3": "brown", "6": "over", "8": "lazy"]
 Dim siCount As Short

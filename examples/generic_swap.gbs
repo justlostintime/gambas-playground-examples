@@ -1,4 +1,6 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Exchanges the values of two variables with Swap. They are Variants, so one can hold a
+' text and the other a number.
 Public Sub Main()
 Dim vA As Variant = " World"
 Dim vB As Variant = 1

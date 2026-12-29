@@ -1,4 +1,7 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Fills a table of 5 by 5 with random numbers from 1 to 20, then searches it for a 20.
+' Break leaves only the inner loop, so a variable tells the outer one to stop too.
+' (Without a 20 in the table it prints row 5 column 5, which does not exist.)
 Public Sub Main()
 Dim siArray As New Short[5, 5]
 Dim siCount0, siCount1 As Short

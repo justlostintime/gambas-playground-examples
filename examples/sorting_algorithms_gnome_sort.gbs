@@ -1,4 +1,6 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Gnome sort: moves forward while two neighbours are in order; if not, it swaps them and
+' takes a step back.
 Public Sub Main()
 Dim siCount As Short
 Dim siCounti As Short = 1

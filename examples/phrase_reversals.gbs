@@ -1,4 +1,6 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Turns a sentence around in three ways: all its letters, the order of its words, and the
+' letters inside each word.
 Public Sub Main()
 Dim sString As String = "rosetta code phrase reversal"  'The string
 Dim sNewString, sTemp As String                         'String variables

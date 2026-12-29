@@ -1,4 +1,6 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' A loop that checks its condition at the end, so it always runs at least once: it counts
+' until the number can be divided by 6.
 Public Sub Main()
 Dim siCount As Short
  

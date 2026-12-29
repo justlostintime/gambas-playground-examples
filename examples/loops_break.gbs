@@ -1,4 +1,6 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Prints random numbers from 0 to 19 in an endless loop. Break leaves the loop when the
+' first number of a pair is 10.
 Public Sub Main()
 Dim byNo As Byte
  

@@ -1,4 +1,5 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Prints SPAM for ever: a loop without a condition. You have to stop the program yourself.
 Public Sub Main()
  
 Do

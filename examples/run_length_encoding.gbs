@@ -1,4 +1,5 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Shortens a text by counting repeated letters: 12 times W becomes 12W.
 Public Sub Main() 
 Dim sString As String = "WWWWWWWWWWWWBWWWWWWWWWWWWBBBWWWWWWWWWWWWWWWWWWWWWWWWBWWWWWWWWWWWWWW"
 Dim siCount As Short = 1

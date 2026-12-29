@@ -1,4 +1,7 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Shows how to deal with errors: Catch runs when something in its procedure goes wrong.
+' The three errors are one raised by the program, a division by zero and a text that is
+' not a whole number.
 Public Sub Main()
 Dim iInteger As Integer
  

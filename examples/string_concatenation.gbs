@@ -1,4 +1,5 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Joins two texts into one with &.
 Public sub main()
 DIM bestclub AS String
 DIM myconcat AS String

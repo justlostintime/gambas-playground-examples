@@ -1,4 +1,5 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Makes a Collection from two arrays: one has the keys, the other the values.
 Public Sub Main()
 Dim sValue As String[] = ["Zero", "One", "Two", "Three", "Four", "Five"]
 Dim sKey As String[] = [0, 1, 2, 3, 4, 5]

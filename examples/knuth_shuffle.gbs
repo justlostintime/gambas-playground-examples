@@ -1,4 +1,7 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Shuffles the numbers 0 to 40 by swapping two random places again and again. (The real
+' Knuth shuffle goes through the list once and swaps each item with a random one not yet
+' done.)
 Public Sub Main()
 Dim iTotal As Integer = 40
 Dim iCount, iRand1, iRand2 As Integer

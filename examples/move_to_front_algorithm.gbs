@@ -1,4 +1,6 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Encodes words as numbers and decodes them again. Each letter becomes its place in the
+' alphabet, and then moves to the front of it, so repeated letters give small numbers.
 Public Sub Main()
 Dim sToCode As String[] = ["broood", "bananaaa", "hiphophiphop"]  'Samples to process
 Dim sHold As New String[]                                         'To store results

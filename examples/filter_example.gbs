@@ -1,4 +1,6 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Picks the even numbers out of 20 random ones in two ways: by copying them to a new
+' array, and by removing the odd ones from the array itself.
 sRandom As New String[]
 '______________________________________________________________________________________________________
 Public Sub Main()

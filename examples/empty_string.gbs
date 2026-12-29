@@ -1,4 +1,6 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Tells empty texts from texts with something in them. In an If, an empty text counts as
+' False.
 Public Sub Main()
 Dim sString As String[] = ["", "Hello", "world", "", "Today", "Tomorrow", "", "", "End!"]
 Dim sTemp As String

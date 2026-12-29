@@ -1,4 +1,6 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Counts from 0 to 100 with Goto, which jumps back to a label, and ends the program with
+' Quit. A loop is usually the better way.
 Public Sub Main()
 Dim siCount As Short
  

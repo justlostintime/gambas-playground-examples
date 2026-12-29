@@ -1,4 +1,5 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Runs a one-line command in the system's shell.
 Public Sub Main()
  
 Shell "echo Hello World"

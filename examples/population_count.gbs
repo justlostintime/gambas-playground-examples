@@ -1,4 +1,7 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Counts the 1s in the binary form of numbers: of the first 30 powers of 3, and of 0, 1, 2
+' and so on to sort them into "evil" numbers (an even count) and "odious" ones (an odd
+' count).
 Public Sub Main()
 Dim sEvil, sOdious As String                         'To store the output for printing Evil and Odious 
 Dim iCount, iEvil, iOdious As Integer                'Counters

@@ -1,4 +1,6 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Runs a system command and keeps what it prints in a variable: here the list of files
+' that ls gives.
 Public Sub Main()
 Dim sStore As String
  

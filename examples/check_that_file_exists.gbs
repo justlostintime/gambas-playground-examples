@@ -1,4 +1,6 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Checks whether files and folders exist, with Exist. It also creates an empty file with
+' an unusual name in your home folder.
 Public Sub Main()
  
 If Exist(User.Home &/ "input.txt") Then Print "'input.txt' does exist in the Home folder"

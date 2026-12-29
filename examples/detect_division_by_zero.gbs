@@ -1,4 +1,6 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Divides by zero on purpose. Try keeps the program from stopping, and the error's text is
+' printed.
 Public Sub Main()
  
 Try Print 1 / 0

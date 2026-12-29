@@ -1,4 +1,6 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Prints a number in a fixed form with Format: five digits before the point, filled up
+' with zeros, and three after it.
 Public Sub Main()
  
 Print Format("7.125", "00000.000")

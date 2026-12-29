@@ -1,4 +1,5 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Lists the names in /etc that end in .d, and looks into all the folders inside it too.
 Public Sub Main()
 Dim sTemp As String
  

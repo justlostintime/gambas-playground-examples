@@ -1,4 +1,5 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Prints what Gambas gives for 0 to the power of 0.
 Public Sub Main()
  
 Print 0 ^ 0

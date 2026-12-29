@@ -1,4 +1,6 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Prints the numbers 1 to 10 in two lines of five, with commas between them. (Usually an
+' exercise for Continue; this one does it with If.)
 Public Sub Main()
 Dim siCount As Short
  

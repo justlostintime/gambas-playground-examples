@@ -1,4 +1,6 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Prints the arguments the program was started with, each with its number. Number 0 is the
+' program itself.
 PUBLIC SUB main()
   DIM l AS Integer
   DIM numparms AS Integer

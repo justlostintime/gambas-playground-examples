@@ -1,4 +1,6 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Shows how to call your own procedures: one without arguments, and one that returns a
+' text and has an optional last argument.
 Public Sub Main()
  
 Hello

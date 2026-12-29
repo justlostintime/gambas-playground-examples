@@ -1,4 +1,6 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Turns a list with lists inside it into one plain list, by leaving out all the brackets
+' of its text. (It takes one character at a time, so each number can have only one digit.)
 'Code 'borrowed' from Run BASIC
  
 Public Sub Main()

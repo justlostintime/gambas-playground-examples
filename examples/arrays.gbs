@@ -1,4 +1,6 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Three ways to use arrays: one filled when it is declared, one with a fixed size, and one
+' that grows with Add. Then it prints some of their items.
 Public Sub Main()
 Dim sFixedArray As String[] = ["Rosetta", "code", "is", "a", "programming", "chrestomathy", "site"]
 Dim sFixedArray1 As New String[10]

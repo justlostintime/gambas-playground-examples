@@ -1,4 +1,6 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Checks whether words can be spelled with a set of children's blocks. Each block has two
+' letters and can be used only once in a word.
 Public Sub Main()
 Dim sCheck As String[] = ["A", "BARK", "BOOK", "TREAT", "COMMON", "SQUAD", "CONFUSE"]
 Dim sBlock As String[] = ["BO", "XK", "DQ", "CP", "NA", "GT", "RE", "TG", "QD", "FS", "JW", "HU", "VI", "AN", "OB", "ER", "FS", "LY", "PC", "ZM"]

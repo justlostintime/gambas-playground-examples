@@ -1,4 +1,6 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Prints Floyd's triangle: 1, 2, 3 and so on, with one number in the first line, two in
+' the second, three in the third. Once with 5 lines and once with 14.
 Public Sub Main()
 Dim siCount, siNo, siCounter As Short
 Dim siLine As Short = 1

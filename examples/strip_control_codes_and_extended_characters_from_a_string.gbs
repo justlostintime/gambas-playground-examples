@@ -1,4 +1,6 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Removes the control codes (such as tabs and new lines) from a text, in two ways: the
+' first also removes special characters such as £ and ©, the second keeps them.
 Public Sub Main()
 Dim sString As String = "The\t \equick\n \fbrownfox \vcost £125.00 or €145.00 or $160.00 \bto \ncapture ©®" 
 Dim sStd, sExtend As String

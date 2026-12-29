@@ -1,4 +1,5 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Defines a function that multiplies two numbers and returns the result.
 Public Sub Main()
  
 Print Multiply(56, 4.66)

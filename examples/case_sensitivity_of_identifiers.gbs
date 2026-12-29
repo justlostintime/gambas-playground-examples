@@ -1,4 +1,6 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Shows that Gambas ignores capital letters in names: dog, Dog and DOG are the same
+' variable.
 Public Sub Main()
 Dim dog As String 
  

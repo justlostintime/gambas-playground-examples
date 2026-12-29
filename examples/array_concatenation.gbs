@@ -1,4 +1,5 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Joins two arrays into one: Insert adds the second array to the end of the first.
 Public Sub Main()
 Dim sString1 As String[] = ["The", "quick", "brown", "fox"]
 Dim sString2 As String[] = ["jumped", "over", "the", "lazy", "dog"]

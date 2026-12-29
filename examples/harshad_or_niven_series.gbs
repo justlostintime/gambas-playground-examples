@@ -1,4 +1,6 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Finds Harshad (or Niven) numbers, which can be divided by the sum of their digits: 18 is
+' one, as 1 + 8 = 9. It prints the first twenty and the first one above 1000.
 Public Sub Main()
 Dim siCount, siLoop, siTotal, siCounter As Short
 Dim sNo, sTemp As String

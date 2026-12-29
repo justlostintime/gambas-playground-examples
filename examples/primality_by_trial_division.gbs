@@ -1,4 +1,6 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Looks for the prime numbers up to 100 by trying to divide each number by all odd numbers
+' up to its square root. (It has a small fault: it lists 1 and leaves out 2.)
 'Reworked from the BBC Basic example
  
 Public Sub Main()

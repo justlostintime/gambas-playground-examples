@@ -1,4 +1,7 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' 100 closed doors: the first round changes every door (opens or closes it), the second
+' every 2nd door, the third every 3rd and so on, 100 times. It prints the doors that are
+' open at the end: the square numbers.
 Public Sub Main()
 Dim bDoor As New Boolean[101]
 Dim siCount1, siCount2, siStart As Short

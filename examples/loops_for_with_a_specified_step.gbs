@@ -1,4 +1,5 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' A For loop that goes up in steps of 5, from 1 to 50, so the text is printed ten times.
 Public Sub Main()
 Dim siCount As Short
  

@@ -1,4 +1,6 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Finds the smallest number whose square ends in 269696, a question Charles Babbage asked
+' in 1837. It simply tries the numbers one after the other.
 Public Sub Main()
 Dim iNum As Long
  

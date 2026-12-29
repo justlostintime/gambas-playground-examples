@@ -1,4 +1,6 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Takes parts out of a text with Mid and Left, by place and length, or from where a letter
+' or a word is found.
 Public Sub Main()
 Dim sString As String = "THE QUICK BROWN FOX JUMPS OVER THE LAZY DOG"
  

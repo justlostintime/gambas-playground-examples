@@ -1,4 +1,5 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Shows a Boolean variable, which is either True or False. A new one starts as False.
 Public Sub Main()
 Dim bX As Boolean
  

@@ -1,4 +1,6 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Writes 51 lines to a file called TestFile in your home folder (an older one is
+' replaced), then reads the file again and prints it.
 Public Sub Main()
 Dim byCount As Byte
 Dim sToSave As String

@@ -1,4 +1,6 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Looks at the beginning and the end of a text with Begins and Ends, and replaces a word
+' with Replace: often enough, without real regular expressions.
 Public Sub Main() 
 Dim sString As String = "Hello world!"
  

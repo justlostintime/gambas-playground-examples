@@ -1,4 +1,6 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Finds the months from 1900 to 2100 that have five Fridays, Saturdays and Sundays: they
+' have 31 days and start on a Friday. It also lists the years without such a month.
 Public Sub Main()
 Dim aMonth As Short[] = [1, 3, 5, 7, 8, 10, 12]                       'All 31 day months
 Dim aMMStore As New String[]                                          'To store results

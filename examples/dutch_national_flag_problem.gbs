@@ -1,4 +1,6 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Puts 20 random colours in the order of the Dutch flag: red, white, blue. The colours are
+' stored as 0, 1 and 2, so sorting the array is enough.
 Public Sub Main()
 Dim Red As String = "0"
 Dim White As String = "1"

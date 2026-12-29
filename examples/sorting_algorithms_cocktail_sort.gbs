@@ -1,4 +1,6 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Cocktail sort: like bubble sort, but it goes through the list from both ends in each
+' round. It prints the list after each round.
 Public Sub Main()
 Dim siCount, siRev, siProcess As Short
 Dim bSorting As Boolean

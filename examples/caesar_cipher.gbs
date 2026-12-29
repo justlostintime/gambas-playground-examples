@@ -1,4 +1,6 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Encrypts a sentence with the Caesar cipher: each letter is replaced by the one three
+' places further on in the alphabet. Change byKey for another distance.
 Public Sub Main()
 Dim byKey As Byte = 3                                                                 'The key (Enter 26 to get the same output as input)
 Dim byCount As Byte                                                                   'Counter

@@ -1,4 +1,7 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Pancake sort: sorts only by turning around the first part of the list, like flipping a
+' pile of pancakes. The largest number goes to the front, then to its place at the end. It
+' prints the list after each flip.
 Public Sub Main()
 Dim nums As New Integer[10]
 Dim L0, L1, n As Integer

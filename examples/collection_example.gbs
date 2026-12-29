@@ -1,4 +1,5 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Uses a Collection to look up words by a key: it prints the names of the digits 0 to 9.
 ' Gambas module file
 
 Public Sub Main()

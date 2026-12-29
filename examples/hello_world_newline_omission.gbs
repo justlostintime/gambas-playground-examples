@@ -1,4 +1,6 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Prints two texts on the same line: a semicolon after Print stops it from starting a new
+' line.
 Public Sub Main()
 
 Print "Goodbye, "; 'The semicolon stops the newline being added

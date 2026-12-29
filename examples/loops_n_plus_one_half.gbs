@@ -1,4 +1,6 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Prints 1 to 10 with commas between the numbers but none after the last one: the last
+' round does only half of the loop.
 Public Sub Main()
 Dim siLoop As Short
  

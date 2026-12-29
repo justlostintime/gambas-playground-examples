@@ -1,4 +1,6 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Makes random lines of square brackets and checks whether every [ has its matching ]. It
+' removes each pair [] until none is left: the line is OK when nothing remains.
 'Altered to prevent lines starting with ']' or ending with '[' being generated as they can't work
  
 siNumberOfBrackets As Short = 20              'Maximum amount of brackets in a line

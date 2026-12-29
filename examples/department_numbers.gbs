@@ -1,4 +1,6 @@
 ' Gambas Playground - most examples by Charlie Ogier
+' Finds all ways to give three departments different numbers from 1 to 7 that add up to
+' 12, where the police must have an even number.
 Public Sub Main()
 Dim siC0, siC1, siC2 As Short
 Dim sOut As New String[]
